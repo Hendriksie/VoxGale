@@ -80,7 +80,7 @@ dev_dependencies:
   # Generates the Drift schema code (lib/storage/app_database.g.dart).
   # 2.16.x is the newest line compatible with drift_dev 2.35.x's
   # build (<5.0.0) constraint.
-  build_runner: ^2.16.2
+  build_runner: ^2.17.2
   # Drift's code generator (latest 2.35.x; drift itself is on 2.35.2).
   drift_dev: ^2.35.3
 
